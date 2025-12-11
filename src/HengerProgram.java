@@ -10,8 +10,11 @@ public class HengerProgram {
     }
 
     public double atlagTerfogat() {
-
-        return 0;
+        double sum=0;
+        for(Hengerek h:hengerek){
+            sum += h.terfogat();
+        }
+        return sum / hengerek.size();
     }
 
     public double csovekSulya() {
@@ -22,18 +25,20 @@ public class HengerProgram {
     public void run() {
         Hengerek h1=new Hengerek(2, 5);
         Hengerek h2=new Hengerek(1, 4);
-        TomorHenger th1=new TomorHenger(6, 2, 3);
-        TomorHenger th2=new TomorHenger(3, 4, 2.5);
-        Cso cs1=new Cso(5, 1,9);
-        Cso cs2=new Cso(4, 7,1);
+        Hengerek th1=new TomorHenger(6, 2, 3);
+        Hengerek th2=new TomorHenger(3, 4, 2.5);
+        Hengerek cs1=new Cso(5, 1,9);
+        Hengerek cs2=new Cso(4, 7,1);
         hengerek.add(h1);
         hengerek.add(h2);
         hengerek.add(th1);
         hengerek.add(th2);
         hengerek.add(cs1);
         hengerek.add(cs2);
+
         int db=Hengerek.getHengerDarab();
         System.out.println("A programban felhasznált hengerek: "+ db);
+
         System.out.println("\nHengerek térfogata: " +Hengerek.getHengerDarab());
         System.out.println("\nHengerek átlag térfogat: " +atlagTerfogat());
         System.out.println("\nCsövek súlya: " +csovekSulya());

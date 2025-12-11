@@ -27,7 +27,8 @@ public class Hengerek {
     public String toString() {
         return "Hengerek{" +
                 "sugar=" + sugar +
-                ", magassag=" + magassag +
+                ", magassag= " + magassag +
+                ", terfogat= "+ terfogat() +
                 '}';
     }
 }

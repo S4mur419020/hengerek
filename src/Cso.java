@@ -24,9 +24,9 @@ public class Cso extends TomorHenger {
     public String toString() {
         return "Cso{" +
                 "sugar=" + getSugar() +
-                ", magassag=" + getMagassag() +
-                ", falvastagsag=" + falvastagsag +
-                ", terfogat=" + terfogat() +
+                ", magassag= " + getMagassag() +
+                ", falvastagsag= " + falvastagsag +
+                ", terfogat= " + terfogat() +
                 "}";
     }
 }
