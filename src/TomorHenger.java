@@ -18,7 +18,8 @@ public class TomorHenger extends Hengerek{
 
     @Override
     public String toString() {
-        return "Tomor" + super.toString() + ", fajsuly=" + fajsuly +
+        String os=super.toString();
+        return os+"Tomor" + super.toString() + ", fajsuly=" + fajsuly +
                 ", suly=" + suly() + "}";
     }
 }

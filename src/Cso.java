@@ -22,7 +22,8 @@ public class Cso extends TomorHenger {
 
     @Override
     public String toString() {
-        return "Cso{" +
+        String os=super.toString();
+        return os+"Cso{" +
                 "sugar=" + getSugar() +
                 ", magassag= " + getMagassag() +
                 ", falvastagsag= " + falvastagsag +
