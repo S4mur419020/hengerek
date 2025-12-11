@@ -17,7 +17,7 @@ public class Cso extends TomorHenger {
     @Override
     public double terfogat() {
         Hengerek belso=new Hengerek(this.getSugar()-this.falvastagsag,this.getMagassag());
-        return super.terfogat()-belso.terfogat();
+        return super.terfogat()- belso.terfogat();
     }
 
     @Override
