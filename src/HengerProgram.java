@@ -9,13 +9,6 @@ public class HengerProgram {
         hengerek = new ArrayList<>();
     }
 
-    public void lista() {
-        hengerek.add(new Hengerek(2, 5));
-        hengerek.add(new TomorHenger(3, 4, 2.5));
-        hengerek.add(new Cso(5, 10, 0.5));
-        hengerek.add(new Cso(4, 7, 1.0));
-    }
-
     public double atlagTerfogat() {
 
         return 0;
@@ -27,10 +20,23 @@ public class HengerProgram {
     }
 
     public void run() {
-        lista();
-        System.out.println("Hengerek száma: " + Hengerek.getHengerDarab());
-        System.out.println("Átlag térfogat: " + atlagTerfogat());
-        System.out.println("Csövek összsúlya: " + csovekSulya());
+        Hengerek h1=new Hengerek(2, 5);
+        Hengerek h2=new Hengerek(1, 4);
+        TomorHenger th1=new TomorHenger(6, 2, 3);
+        TomorHenger th2=new TomorHenger(3, 4, 2.5);
+        Cso cs1=new Cso(5, 1,9);
+        Cso cs2=new Cso(4, 7,1);
+        hengerek.add(h1);
+        hengerek.add(h2);
+        hengerek.add(th1);
+        hengerek.add(th2);
+        hengerek.add(cs1);
+        hengerek.add(cs2);
+        int db=Hengerek.getHengerDarab();
+        System.out.println("A programban felhasznált hengerek: "+ db);
+        System.out.println("\nHengerek térfogata: " +Hengerek.getHengerDarab());
+        System.out.println("\nHengerek átlag térfogat: " +atlagTerfogat());
+        System.out.println("\nCsövek súlya: " +csovekSulya());
         System.out.println("\nLista:");
         hengerek.forEach(System.out::println);
     }
