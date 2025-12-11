@@ -7,7 +7,7 @@ public class Cso extends TomorHenger {
     }
 
     public Cso(double sugar, double magassag, double falvastagsag) {
-        this(sugar, magassag, 1.0, falvastagsag);
+        this(sugar, magassag, 1, falvastagsag);
     }
 
     public double getFalvastagsag() {
@@ -16,10 +16,8 @@ public class Cso extends TomorHenger {
 
     @Override
     public double terfogat() {
-        double r = getSugar();
-        double m = getMagassag();
-        double belsoR = r - falvastagsag;
-        return Math.PI * (r*r - belsoR*belsoR) * m;
+
+        return super.terfogat();
     }
 
     @Override
