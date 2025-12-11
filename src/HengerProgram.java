@@ -1,3 +1,4 @@
+import java.sql.SQLOutput;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -10,22 +11,22 @@ public class HengerProgram {
     }
 
     public double atlagTerfogat() {
-        double sum=0;
-        for(Hengerek h:hengerek){
-            sum += h.terfogat();
+        double osszV=0;
+        for(Hengerek h : hengerek){
+            osszV += h.terfogat();
         }
-        return sum / hengerek.size();
+        return osszV / Hengerek.getHengerDarab();
     }
 
     public double csovekSulya() {
 
-        double sum = 0;
+        double osszS = 0;
         for (Hengerek h : hengerek) {
             if (h instanceof Cso c) {
-                sum += c.suly();
+                osszS += c.suly();
             }
         }
-        return sum;
+        return osszS;
     }
 
     public void run() {
@@ -45,9 +46,10 @@ public class HengerProgram {
         int db=Hengerek.getHengerDarab();
         System.out.println("A programban felhasznált hengerek: "+ db);
 
-        System.out.println("\nHengerek térfogata: " +Hengerek.getHengerDarab());
-        System.out.println("\nHengerek átlag térfogat: " +atlagTerfogat());
-        System.out.println("\nCsövek súlya: " +csovekSulya());
+        System.out.println("Hengerek térfogata: " +Hengerek.getHengerDarab());
+        System.out.println("Hengerek átlag térfogat: " +atlagTerfogat());
+        System.out.println("Csövek súlya: " +csovekSulya());
+        System.out.println("Össz darab: "+Hengerek.getHengerDarab());
         System.out.println("\nLista:");
         hengerek.forEach(System.out::println);
     }

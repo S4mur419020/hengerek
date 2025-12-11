@@ -8,6 +8,10 @@ public class Hengerek {
         hengerDarab++;
     }
 
+    protected static void hengerdbCsokken() {
+        Hengerek.hengerDarab--;
+    }
+
     public static int getHengerDarab() {
         return hengerDarab;
     }
