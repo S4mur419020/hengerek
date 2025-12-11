@@ -6,7 +6,7 @@ public class TomorHenger extends Hengerek{
         this.fajsuly = fajsuly;
     }
     public TomorHenger(double sugar, double magassag) {
-        this(sugar, magassag, 1.0);
+        this(sugar, magassag, 1);
     }
     public double getFajsuly() {
         return fajsuly;

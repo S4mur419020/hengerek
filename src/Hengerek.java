@@ -28,7 +28,6 @@ public class Hengerek {
         return "Hengerek{" +
                 "sugar=" + sugar +
                 ", magassag=" + magassag +
-                ", terfogat=" + terfogat() +
                 '}';
     }
 }
