@@ -19,7 +19,13 @@ public class HengerProgram {
 
     public double csovekSulya() {
 
-        return 0;
+        double sum = 0;
+        for (Hengerek h : hengerek) {
+            if (h instanceof Cso c) {
+                sum += c.suly();
+            }
+        }
+        return sum;
     }
 
     public void run() {
@@ -27,7 +33,7 @@ public class HengerProgram {
         Hengerek h2=new Hengerek(1, 4);
         Hengerek th1=new TomorHenger(6, 2, 3);
         Hengerek th2=new TomorHenger(3, 4, 2.5);
-        Hengerek cs1=new Cso(5, 1,9);
+        Hengerek cs1=new Cso(1, 1,1);
         Hengerek cs2=new Cso(4, 7,1);
         hengerek.add(h1);
         hengerek.add(h2);
@@ -35,7 +41,7 @@ public class HengerProgram {
         hengerek.add(th2);
         hengerek.add(cs1);
         hengerek.add(cs2);
-
+        System.out.println("V: "+cs1.terfogat());
         int db=Hengerek.getHengerDarab();
         System.out.println("A programban felhasznált hengerek: "+ db);
 
